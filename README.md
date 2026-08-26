@@ -139,6 +139,8 @@ SciPy rfft — extracts heart rate and breath rate from raw signal. Twice as fas
 Flask — streams live video, serves the dashboard, fits in one file. Clone it and it runs.
 Chart.js — live stats at 100ms refresh, no build step, no lag.
 
+The app has a browser frontend (the JavaScript running in MONITOR_TEMPLATE) and a Python backend (the Flask app with MonitoringSystem, VideoProcessor, etc.).
+
 **On the choice of Flask over FastAPI:**
 
 FastAPI can stream MJPEG. Flask can also stream MJPEG. The difference is that Flask does it with less ceremony around async generators.
